@@ -4,14 +4,24 @@ Tick a box when done, and note the date. `[x]` = done. Tasks tagged **(Round 4)*
  
 **Size key:** S = under an hour, M = a session, L = several sessions
  
-List refreshed 02/11/26. Project #14 (beginner Python lessons repo) is paused, not abandoned.
- 
+List refreshed 25/12/26 (was 02/11/26). Refresh changes: Round 4 priority shortlist below at top; new projects since November added (DataTidy, video analysis tool, AO3 skin); LibreOffice check linked to the verified CLI-Anything harness. Project #14 (beginner Python lessons repo) is paused, not abandoned.
+
 ## Progress by round
- 
+
 - Round 1: safety checks (Discord Bot token check, Song Quiz passwords) - done
 - Round 2: repo polish (`LICENSE`, README sections, topics and About, fresh clone test) - done
 - Round 3: profile and portfolio (profile README, pinned repos, links, phone-size test, favicon and 404) - done
 - Round 4: small quick wins inside each project - In progress
+
+### Round 4 priority shortlist (do these first, S before M)
+
+1. S: Ball Drop high score to file
+2. S: Ball Drop pause key
+3. S: Ball Drop gameplay GIF in README
+4. S: Task Tracker `GET /tasks?done=true` filter
+5. S: Task Tracker database path from environment variable
+6. S: Task Tracker production server note (gunicorn/waitress) in README
+7. M: `tests.yml` (pytest + ruff) for Task Tracker only — Heart-Rate, Line-Following, Prosthetic Hand done Nov 2026; Task Tracker waits for its tests
 ---
  
 ## Across every project
@@ -55,12 +65,12 @@ List refreshed 02/11/26. Project #14 (beginner Python lessons repo) is paused, n
 - [x] S: Document the cron setup in the README
 ## Ball Drop
  
-- [ ] S: Save the high score to a file **(Round 4)**
+- [x] S: Save the high score to a file **(Round 4)** (done 25/12/26)
 - [ ] M: Add sound effects and a mute key
-- [ ] S: Add a pause key **(Round 4)**
+- [x] S: Add a pause key **(Round 4)** (done 25/12/26)
 - [ ] M: Add power-ups (slow-down, extra life)
 - [ ] M: Refactor the player and ball into classes
-- [ ] S: Add a GIF of gameplay to the README **(Round 4)**
+- [x] S: Add a GIF of gameplay to the README **(Round 4)** (done 25/12/26)
 ## Python Practice (message bot, loops, dice game)
  
 - [x] S: Add a short README section explaining each exercise
@@ -103,7 +113,7 @@ List refreshed 02/11/26. Project #14 (beginner Python lessons repo) is paused, n
 - [ ] M: Add month-over-month change to the "By month" sheet
 - [ ] M: Add `--from` and `--to` date options
 - [ ] M: Let the column names be set in a config file or options
-- [ ] S: Open the output in LibreOffice Calc (free) and note the result in the README
+- [ ] S: Open the output in LibreOffice Calc (free) and note the result in the README (trial candidate: CLI-Anything `libreoffice` harness, verified 25/12/26 — media archive #26)
 - [ ] S: Check whether the chart text is readable in dark mode
 - [ ] M: Add `pytest` tests for `summarise` using a tiny hand-made DataFrame
 ## Task Tracker API
@@ -139,6 +149,28 @@ More Task Tracker ideas are parked at the bottom of this file.
 - [ ] S: Make `demo.py` save the GIF only when asked (a `--save` option), so running it doesn't overwrite the committed one
 - [ ] M: Add a fourth gesture, such as a pinch, with its own size and smoothness
 - [ ] S: Add type hints to the main functions
+## DataTidy (added at refresh 25/12/26)
+
+Built Dec 2026 (side-hustle/homelab direction, local tool). Practice opportunities from the CSV/report skills since:
+
+- [ ] M: Turn the fresh-extract pack checks into a real `pytest` suite with tiny fake CSVs (edge cases: empty file, apostrophes in names, mixed encodings/delimiters)
+- [ ] S: Synthetic messy-data generator script, so test data is reproducible instead of hand-made files
+- [ ] M: Hosted-readiness checklist only when hosting is real (UX laws + break-list from media archive #11/#12) — do not build hosted features early
+
+## Video analysis tool (added at refresh 25/12/26)
+
+`tiktok.py` in OpenCode config (Whisper transcripts + contact sheets), used Dec 2026 media dumps:
+
+- [ ] S: Batch mode: process a whole folder of videos into one indexed output folder
+- [ ] S: Warn when the Whisper model garbles proper nouns (flag low-confidence names for manual check)
+
+## AO3 Skin (Fusion) (added at refresh 25/12/26)
+
+CSS/skin project, desktop fixes done Dec 2026:
+
+- [ ] S: Responsive check list (sidebar, text size, mobile buttons) kept as a repeatable test note after each change
+- [ ] M: Document which snippets are load-bearing (do-not-edit list) in the repo README
+
 ## Parked for later
  
 Ideas I'm keeping but not doing soon.

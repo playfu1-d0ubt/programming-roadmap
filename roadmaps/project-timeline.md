@@ -71,7 +71,7 @@ Starts after Phase 4. Only look at one stage at a time. Stage 5D is optional, an
 
 | # | Project | Status | Skills | Finished |
 | --- | --- | --- | --- | --- |
-| 15 | Password strength checker | Planned | Input checking, string handling, file handling (common-password list), scoring rules | |
+| 15 | Password strength checker | Done | Input checking, string handling, file handling (common-password list), scoring rules | 25/12/26 |
 | 16 | Python AI chat bot | Planned | Calling an external API, keeping conversation history, secrets in `.env`, error handling | |
 | 17 | Focus blocker extension | Planned | JavaScript, browser extension basics, timers, storing settings | |
 

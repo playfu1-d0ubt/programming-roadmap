@@ -102,10 +102,10 @@ The flagship uses synthetic data and is a learning simulation, not a medical dev
 
 After Project Phases 3 and 4, review the stretch-task file:
 
-- [ ] Remove or mark tasks that are no longer relevant.
-- [ ] Add practice opportunities based on the skills learned in the core exercises and new projects.
-- [ ] Keep tasks grouped by project and prioritise them by usefulness and effort.
-- [ ] Prefer small, meaningful improvements over polishing everything at once.
+- [x] Remove or mark tasks that are no longer relevant. (Refreshed 25/12/26: Round 4 shortlist at top of `stretch-tasks.md`)
+- [x] Add practice opportunities based on the skills learned in the core exercises and new projects. (Added DataTidy, video analysis tool, AO3 skin sections 25/12/26)
+- [x] Keep tasks grouped by project and prioritise them by usefulness and effort.
+- [x] Prefer small, meaningful improvements over polishing everything at once.
 
 ### 5. Complete the refreshed stretch tasks
 
@@ -123,7 +123,7 @@ Keep these as a backlog, not as current tasks.
 
 ### Stage 5A: Quick wins
 
-- [ ] Password strength checker
+- [x] Password strength checker (25/12/26)
 - [ ] Python AI chat bot
 - [ ] Focus blocker browser extension
 
